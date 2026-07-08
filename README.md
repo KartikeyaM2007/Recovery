@@ -1,7 +1,7 @@
 # Recovery
 
 A polished local-first productivity dashboard for UPSC preparation, AI/ML learning, DSA, project building, job applications, gym, supplements, and night routine tracking. The UI uses a warm cream, black, and dark-teal command-center theme with compact spreadsheet-style habit grids.
-
+live : https://recovery-iota-rust.vercel.app/
 ## Setup
 
 ```bash
