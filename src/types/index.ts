@@ -8,6 +8,8 @@ export type TaskCategory =
   | "supplements"
   | "night";
 
+export type AppearanceTheme = "recovery" | "straight" | "blueprint" | "paper" | "mono" | "sage" | "midnight";
+
 export type Task = {
   id: string;
   title: string;
@@ -47,7 +49,7 @@ export type AppSettings = {
   supplements: string[];
   habitTemplates: HabitTemplate[];
   deletedTaskIds: string[];
-  theme: "system" | "light";
+  theme: AppearanceTheme;
 };
 
 export type AppData = {

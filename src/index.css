@@ -17,9 +17,165 @@
   --ochre: #e8b94a;
   --mint: #a4d4c5;
   --coral: #ff6b5a;
+  --panel-bg: color-mix(in srgb, var(--canvas) 85%, white);
+  --metric-bg: color-mix(in srgb, white 72%, var(--surface-card));
+  --field-bg: color-mix(in srgb, white 80%, var(--canvas));
+  --control-bg: color-mix(in srgb, white 70%, var(--canvas));
+  --subtle-bg: color-mix(in srgb, var(--surface-card) 82%, white);
+  --accent-soft: color-mix(in srgb, var(--mint) 28%, white);
+  --on-primary: #ffffff;
+  --ambient-line: rgba(26, 58, 58, 0.06);
+  --ambient-sweep: rgba(232, 185, 74, 0.08);
+  --shadow: rgba(26, 58, 58, 0.06);
   color: var(--ink);
   background: var(--canvas);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+[data-theme="straight"] {
+  --canvas: #070707;
+  --surface-soft: #0e0e0e;
+  --surface-card: #151515;
+  --surface-strong: #292929;
+  --ink: #ffffff;
+  --body: #eeeeee;
+  --muted: #c7c7c7;
+  --hairline: #343434;
+  --primary: #ffffff;
+  --teal: #f1f1f1;
+  --pink: #d9d9d9;
+  --lavender: #b7b7b7;
+  --peach: #e7e7e7;
+  --ochre: #f7f7f7;
+  --mint: #cccccc;
+  --coral: #ffffff;
+  --panel-bg: #101010;
+  --metric-bg: #141414;
+  --field-bg: #0b0b0b;
+  --control-bg: #121212;
+  --subtle-bg: #181818;
+  --accent-soft: #242424;
+  --on-primary: #050505;
+  --ambient-line: rgba(255, 255, 255, 0.05);
+  --ambient-sweep: rgba(255, 255, 255, 0.06);
+  --shadow: rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="blueprint"] {
+  --canvas: #f5f9ff;
+  --surface-soft: #eaf3ff;
+  --surface-card: #dbeafe;
+  --surface-strong: #bfdbfe;
+  --ink: #0b1426;
+  --body: #243b5a;
+  --muted: #5b708f;
+  --hairline: #bdd4f5;
+  --primary: #153e75;
+  --teal: #0f2f5f;
+  --pink: #3b82f6;
+  --lavender: #93c5fd;
+  --peach: #60a5fa;
+  --ochre: #2563eb;
+  --mint: #bfdbfe;
+  --coral: #1d4ed8;
+  --accent-soft: #e0f2fe;
+  --ambient-line: rgba(37, 99, 235, 0.08);
+  --ambient-sweep: rgba(96, 165, 250, 0.1);
+}
+
+[data-theme="paper"] {
+  --canvas: #ffffff;
+  --surface-soft: #fafafa;
+  --surface-card: #f5f5f5;
+  --surface-strong: #e5e5e5;
+  --ink: #0f0f0f;
+  --body: #333333;
+  --muted: #686868;
+  --hairline: #dedede;
+  --primary: #111111;
+  --teal: #111111;
+  --pink: #666666;
+  --lavender: #888888;
+  --peach: #bdbdbd;
+  --ochre: #2f2f2f;
+  --mint: #d6d6d6;
+  --coral: #444444;
+  --accent-soft: #f1f1f1;
+  --ambient-line: rgba(0, 0, 0, 0.045);
+  --ambient-sweep: rgba(0, 0, 0, 0.035);
+}
+
+[data-theme="mono"] {
+  --canvas: #f4f4f4;
+  --surface-soft: #ececec;
+  --surface-card: #e2e2e2;
+  --surface-strong: #cfcfcf;
+  --ink: #242424;
+  --body: #3f3f3f;
+  --muted: #696969;
+  --hairline: #d2d2d2;
+  --primary: #242424;
+  --teal: #343434;
+  --pink: #737373;
+  --lavender: #a3a3a3;
+  --peach: #8b8b8b;
+  --ochre: #525252;
+  --mint: #c7c7c7;
+  --coral: #5f5f5f;
+  --accent-soft: #e7e7e7;
+  --ambient-line: rgba(36, 36, 36, 0.06);
+  --ambient-sweep: rgba(115, 115, 115, 0.07);
+}
+
+[data-theme="sage"] {
+  --canvas: #f4fbf6;
+  --surface-soft: #edf7ef;
+  --surface-card: #e3f0e5;
+  --surface-strong: #cde4d5;
+  --ink: #10251d;
+  --body: #29483b;
+  --muted: #61786e;
+  --hairline: #c8dccf;
+  --primary: #12362a;
+  --teal: #174b38;
+  --pink: #7fb89a;
+  --lavender: #bfd8c7;
+  --peach: #d2c28f;
+  --ochre: #8ca85f;
+  --mint: #a8d4b7;
+  --coral: #5f8f72;
+  --accent-soft: #e2f3e8;
+  --ambient-line: rgba(23, 75, 56, 0.07);
+  --ambient-sweep: rgba(127, 184, 154, 0.12);
+}
+
+[data-theme="midnight"] {
+  --canvas: #08111f;
+  --surface-soft: #0d192b;
+  --surface-card: #12213a;
+  --surface-strong: #213653;
+  --ink: #eef5ff;
+  --body: #d7e6fb;
+  --muted: #aac1df;
+  --hairline: #29415f;
+  --primary: #dcecff;
+  --teal: #9bc3ff;
+  --pink: #93c5fd;
+  --lavender: #b8c7ff;
+  --peach: #7dd3fc;
+  --ochre: #6aa9ff;
+  --mint: #8bd3dd;
+  --coral: #f0abfc;
+  --panel-bg: #0e1a2c;
+  --metric-bg: #13223a;
+  --field-bg: #0a1524;
+  --control-bg: #101d31;
+  --subtle-bg: #182842;
+  --accent-soft: #172f52;
+  --on-primary: #06101d;
+  --ambient-line: rgba(154, 195, 255, 0.07);
+  --ambient-sweep: rgba(106, 169, 255, 0.08);
+  --shadow: rgba(0, 0, 0, 0.32);
 }
 
 * {
@@ -49,12 +205,42 @@ button {
   color: var(--ink);
 }
 
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--canvas) 96%, white), var(--canvas)),
+    var(--canvas);
+  color: var(--ink);
+}
+
+.app-shell::before {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 52px, var(--ambient-line) 52px 53px),
+    repeating-linear-gradient(0deg, transparent 0 52px, var(--ambient-line) 52px 53px),
+    linear-gradient(115deg, transparent 18%, var(--ambient-sweep) 38%, transparent 58%);
+  background-size: 100% 100%, 100% 100%, 220% 220%;
+  opacity: 0.72;
+  animation: ambient-drift 22s linear infinite;
+}
+
+.app-shell > header,
+.app-shell > main {
+  position: relative;
+  z-index: 1;
+}
+
 .app-header {
   position: sticky;
   top: 0;
   z-index: 40;
   border-bottom: 1px solid var(--hairline);
-  background: color-mix(in srgb, var(--canvas) 92%, white);
+  background: color-mix(in srgb, var(--canvas) 92%, transparent);
   backdrop-filter: blur(16px);
 }
 
@@ -71,13 +257,14 @@ button {
   font-size: clamp(32px, 5vw, 54px);
   font-weight: 600;
   line-height: 1;
+  animation: wordmark-in 700ms ease both;
 }
 
 .status-card {
   min-width: 260px;
   border-radius: 18px;
   background: var(--teal);
-  color: white;
+  color: var(--on-primary);
   padding: 14px 18px;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
 }
@@ -86,8 +273,8 @@ button {
   overflow: hidden;
   border: 1px solid var(--hairline);
   border-radius: 18px;
-  background: color-mix(in srgb, var(--canvas) 85%, white);
-  box-shadow: 0 12px 30px rgba(26, 58, 58, 0.06);
+  background: var(--panel-bg);
+  box-shadow: 0 12px 30px var(--shadow);
   animation: panel-in 220ms ease both;
 }
 
@@ -96,7 +283,7 @@ button {
   align-items: center;
   min-height: 42px;
   background: var(--teal);
-  color: white;
+  color: var(--on-primary);
   padding: 10px 16px;
   font-size: 14px;
   font-weight: 800;
@@ -108,9 +295,9 @@ button {
   overflow: hidden;
   border: 1px solid var(--hairline);
   border-radius: 18px;
-  background: color-mix(in srgb, white 72%, var(--surface-card));
+  background: var(--metric-bg);
   padding: 18px;
-  box-shadow: 0 12px 28px rgba(26, 58, 58, 0.06);
+  box-shadow: 0 12px 28px var(--shadow);
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
@@ -118,7 +305,7 @@ button {
 
 .metric-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 18px 36px rgba(26, 58, 58, 0.1);
+  box-shadow: 0 18px 36px var(--shadow);
 }
 
 .metric-card:nth-child(6n + 1)::after,
@@ -179,11 +366,11 @@ header nav button.nav-tab.nav-tab-active:hover,
 header nav button.nav-tab.nav-tab-active:focus {
   border-color: var(--primary) !important;
   background: var(--primary) !important;
-  color: #ffffff !important;
+  color: var(--on-primary) !important;
 }
 
 header nav button.nav-tab.nav-tab-active svg {
-  color: #ffffff !important;
+  color: var(--on-primary) !important;
 }
 
 .action-button,
@@ -207,7 +394,7 @@ header nav button.nav-tab.nav-tab-active svg {
 .action-button {
   border: 1px solid var(--primary);
   background: var(--primary);
-  color: white;
+  color: var(--on-primary);
 }
 
 .action-button:hover {
@@ -217,7 +404,7 @@ header nav button.nav-tab.nav-tab-active svg {
 
 .ghost-button {
   border: 1px solid var(--hairline);
-  background: color-mix(in srgb, white 70%, var(--canvas));
+  background: var(--control-bg);
   color: var(--ink);
 }
 
@@ -237,7 +424,7 @@ header nav button.nav-tab.nav-tab-active svg {
   min-height: 44px;
   border: 1px solid var(--hairline);
   border-radius: 12px;
-  background: color-mix(in srgb, white 80%, var(--canvas));
+  background: var(--field-bg);
   color: var(--ink);
   padding: 10px 14px;
   font-size: 14px;
@@ -246,7 +433,7 @@ header nav button.nav-tab.nav-tab-active svg {
 
 .field:focus {
   border-color: var(--ink);
-  box-shadow: 0 0 0 3px rgba(232, 185, 74, 0.22);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ochre) 24%, transparent);
 }
 
 .check-tile {
@@ -256,7 +443,7 @@ header nav button.nav-tab.nav-tab-active svg {
   gap: 12px;
   border: 1px solid var(--hairline);
   border-radius: 16px;
-  background: color-mix(in srgb, white 82%, var(--canvas));
+  background: var(--field-bg);
   padding: 14px;
   text-align: left;
   transition:
@@ -268,7 +455,7 @@ header nav button.nav-tab.nav-tab-active svg {
 .check-tile:hover {
   transform: translateY(-1px);
   border-color: var(--ochre);
-  background: #fffdf7;
+  background: var(--subtle-bg);
 }
 
 .check-box {
@@ -281,13 +468,13 @@ header nav button.nav-tab.nav-tab-active svg {
   margin-top: 2px;
   border: 2px solid color-mix(in srgb, var(--teal) 25%, var(--hairline));
   border-radius: 7px;
-  background: white;
-  color: white;
+  background: var(--field-bg);
+  color: var(--on-primary);
 }
 
 .check-tile-complete {
   border-color: var(--teal);
-  background: color-mix(in srgb, var(--mint) 34%, white);
+  background: var(--accent-soft);
 }
 
 .check-tile-complete .check-box {
@@ -299,7 +486,7 @@ header nav button.nav-tab.nav-tab-active svg {
   height: 8px;
   overflow: hidden;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--surface-strong) 70%, white);
+  background: color-mix(in srgb, var(--surface-strong) 70%, var(--field-bg));
 }
 
 .progress-fill {
@@ -317,7 +504,7 @@ header nav button.nav-tab.nav-tab-active svg {
 }
 
 .heat-0 {
-  background: #efe9d8;
+  background: var(--surface-strong);
 }
 
 .heat-red-1 {
@@ -353,7 +540,7 @@ header nav button.nav-tab.nav-tab-active svg {
   height: 24px;
   border: 1px solid color-mix(in srgb, var(--teal) 20%, var(--hairline));
   border-radius: 7px;
-  background: #fffdf7;
+  background: var(--field-bg);
   color: var(--ink);
   font-size: 10px;
   font-weight: 800;
@@ -371,14 +558,14 @@ header nav button.nav-tab.nav-tab-active svg {
 .monthly-cell-complete {
   border-color: var(--teal);
   background: var(--teal);
-  color: white;
+  color: var(--on-primary);
 }
 
 .calendar-day {
   min-height: 112px;
   border: 1px solid var(--hairline);
   border-radius: 16px;
-  background: color-mix(in srgb, white 75%, var(--canvas));
+  background: var(--field-bg);
   padding: 14px;
   text-align: left;
   transition:
@@ -390,13 +577,84 @@ header nav button.nav-tab.nav-tab-active svg {
 .calendar-day:hover {
   transform: translateY(-2px);
   border-color: var(--teal);
-  background: #fffdf7;
+  background: var(--subtle-bg);
 }
 
 .calendar-day-active {
   border-color: var(--teal);
-  background: color-mix(in srgb, var(--mint) 24%, white);
-  box-shadow: 0 0 0 3px rgba(164, 212, 197, 0.36);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--mint) 36%, transparent);
+}
+
+.appearance-card {
+  display: block;
+  min-height: 138px;
+  border: 1px solid var(--hairline);
+  border-radius: 16px;
+  background: var(--field-bg);
+  color: var(--ink);
+  padding: 16px;
+  text-align: left;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.appearance-card:hover {
+  transform: translateY(-1px);
+  border-color: var(--teal);
+}
+
+.appearance-card-active {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 20%, transparent);
+}
+
+.appearance-check {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.appearance-swatch {
+  width: 36px;
+  height: 26px;
+  border: 1px solid var(--hairline);
+  border-radius: 8px;
+}
+
+.app-shell :is(.text-slate-500, .text-slate-600, .text-slate-700, .text-slate-800) {
+  color: var(--body) !important;
+}
+
+.app-shell :is(.bg-slate-50, .bg-slate-100) {
+  background-color: var(--subtle-bg) !important;
+}
+
+.app-shell :is(.border-slate-200) {
+  border-color: var(--hairline) !important;
+}
+
+.app-shell .text-\[\#003c3c\],
+.app-shell .text-\[\#005f4f\] {
+  color: var(--teal) !important;
+}
+
+.app-shell .text-\[\#a4d4c5\] {
+  color: color-mix(in srgb, var(--on-primary) 72%, var(--mint)) !important;
+}
+
+.app-shell .bg-\[\#effaf5\],
+.app-shell .bg-\[\#e6f6ef\],
+.app-shell .bg-\[\#fffdf7\] {
+  background-color: var(--accent-soft) !important;
 }
 
 @keyframes panel-in {
@@ -407,6 +665,26 @@ header nav button.nav-tab.nav-tab-active svg {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@keyframes wordmark-in {
+  from {
+    opacity: 0.7;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ambient-drift {
+  from {
+    background-position: 0 0, 0 0, 0% 50%;
+  }
+  to {
+    background-position: 0 0, 0 0, 100% 50%;
   }
 }
 

@@ -25,7 +25,7 @@ export const defaultSettings: AppSettings = {
   ],
   habitTemplates: [],
   deletedTaskIds: [],
-  theme: "light",
+  theme: "recovery",
 };
 
 const categoryWeight = (category: TaskCategory) =>

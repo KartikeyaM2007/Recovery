@@ -1,4 +1,4 @@
-# Life Command Center
+# Recovery
 
 A polished local-first productivity dashboard for UPSC preparation, AI/ML learning, DSA, project building, job applications, gym, supplements, and night routine tracking. The UI uses a warm cream, black, and dark-teal command-center theme with compact spreadsheet-style habit grids.
 
@@ -24,6 +24,8 @@ npm run build
 - Calendar command deck where clicking a date opens a connected day detail view.
 - Weekly planner with Monday-Sunday cards and quick week navigation.
 - Monthly habit grid with analytics, top habit ranking, per-day toggles, and add/delete controls for connected habits.
+- Seven appearance layouts: Recovery Cream, Straight Black, Blue White, Paper Ink, Monochrome, Sage Calm, and Midnight Focus.
+- Calm professional background motion plus a subtle animated Recovery wordmark.
 - Delete controls work on default and custom rows. Default tasks are hidden globally; custom connected habits are removed globally.
 - Row deletion lives behind Manage rows so core habits are harder to remove by accident, and hidden defaults can be restored.
 - Recharts analytics for daily progress, weekly progress, category breakdown, supplements, gym, and UPSC vs AI/ML hours.

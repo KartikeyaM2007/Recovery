@@ -1,9 +1,10 @@
-import type { AppData, DailyRecord } from "../types";
+import type { AppData, AppearanceTheme, DailyRecord } from "../types";
 import { mergeTasks, defaultSettings } from "./tasks";
 import { toDateKey } from "./date";
 
 const STORAGE_KEY = "life-command-center:v1";
 const AUTO_RESTORE_TASK_IDS = new Set(["gym-1", "gym-2", "gym-3"]);
+const VALID_THEMES = new Set<AppearanceTheme>(["recovery", "straight", "blueprint", "paper", "mono", "sage", "midnight"]);
 
 export function emptyData(): AppData {
   return {
@@ -25,6 +26,7 @@ export function loadData(): AppData {
         ...(parsed.settings ?? {}),
         habitTemplates: parsed.settings?.habitTemplates ?? [],
         deletedTaskIds,
+        theme: normalizeTheme(parsed.settings?.theme),
       },
     };
   } catch {
@@ -59,10 +61,16 @@ export function validateImport(value: unknown): AppData | null {
       ...(candidate.settings ?? {}),
       habitTemplates: candidate.settings?.habitTemplates ?? [],
       deletedTaskIds,
+      theme: normalizeTheme(candidate.settings?.theme),
     },
   };
 }
 
 export function clearStoredData() {
   localStorage.removeItem(STORAGE_KEY);
+}
+
+function normalizeTheme(theme: unknown): AppearanceTheme {
+  if (typeof theme === "string" && VALID_THEMES.has(theme as AppearanceTheme)) return theme as AppearanceTheme;
+  return defaultSettings.theme;
 }

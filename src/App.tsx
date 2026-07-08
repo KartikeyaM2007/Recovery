@@ -208,7 +208,7 @@ function App() {
       try {
         const imported = validateImport(JSON.parse(String(reader.result)));
         if (!imported) {
-          window.alert("That JSON does not look like a Life Command Center export.");
+          window.alert("That JSON does not look like a Recovery export.");
           return;
         }
         setData(imported);
@@ -220,7 +220,7 @@ function App() {
   }
 
   function resetAllData() {
-    if (!window.confirm("Reset all Life Command Center data on this browser?")) return;
+    if (!window.confirm("Reset all Recovery data on this browser?")) return;
     clearStoredData();
     setData(emptyData());
     setSelectedDate(toDateKey(new Date()));
@@ -229,12 +229,12 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen">
+    <div className="app-shell min-h-screen" data-theme={data.settings.theme}>
       <header className="app-header">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-5 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <p className="eyebrow">Mission Control</p>
-            <h1 className="brand-title">Life Command Center</h1>
+            <h1 className="brand-title">Recovery</h1>
             <p className="mt-1 text-sm text-slate-500">{formatLongDate(selectedDate)}</p>
           </div>
           <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
